@@ -11,3 +11,9 @@ Welkom op de V&A wiki.
 # Instructies voor contributors
 
 WIP
+
+- V&A stylesheet
+- V&A tests
+- Abbreviations (tijdschriften, rechtbanken)
+- Legal resources (rechtbanken)
+- Translators (voor importeren van verwijzingen via de browser van specifieke websites)
